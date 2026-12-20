@@ -31,7 +31,7 @@ proxies:
   udp: true
 - name: 🇲🇽 MX 04 - xiaohe
   type: vmess
-  server: 151.242.20.15
+  server: 151.242.20.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -39,11 +39,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.242.20.15
+  servername: ''
 - name: 🇲🇽 MX 05 - xiaohe
   type: vmess
-  server: 151.242.20.15
-  port: 11371
+  server: 151.242.20.35
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
