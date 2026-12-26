@@ -6,35 +6,35 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
   type: vless
-  server: 104.17.70.206
-  port: 8443
-  uuid: bb92a111-892e-48a9-ab64-18e263edd643
+  server: 104.21.90.210
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: freenettunneling.sahanwickraramasinghe.tech
+  servername: xx.jimobenpao.com
   network: ws
   ws-opts:
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+    path: /
     headers:
-      Host: freenettunneling.sahanwickraramasinghe.tech
+      Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 02 - xiaohe
   type: vless
-  server: 172.67.156.147
+  server: 104.16.231.132
   port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
+  servername: lay-prairie-corporation-lines.trycloudflare.com
   network: ws
   ws-opts:
-    path: /tyxyws?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+    path: /AXiiovrXQp
     headers:
-      Host: jp3.yohototo.top
+      Host: lay-prairie-corporation-lines.trycloudflare.com
 - name: 🌐 其他地区 (Other) 03 - xiaohe
   type: vless
-  server: 172.67.161.104
+  server: www.npmjs.com
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -48,21 +48,20 @@ proxies:
       Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 04 - xiaohe
   type: vless
-  server: 104.18.9.55
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  server: 104.26.0.1
+  port: 2052
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: xx.jimobenpao.com
   network: ws
   ws-opts:
-    path: /
+    path: /rain1226
     headers:
-      Host: xx.jimobenpao.com
+      Host: eu02.123450908.xyz
 - name: 🌐 其他地区 (Other) 05 - xiaohe
   type: vless
-  server: 104.21.90.210
+  server: icook.hk
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -76,7 +75,7 @@ proxies:
       Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 06 - xiaohe
   type: vless
-  server: 104.26.0.1
+  server: eu02.123450908.xyz
   port: 2052
   uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
   udp: true
@@ -89,7 +88,7 @@ proxies:
       Host: eu02.123450908.xyz
 - name: 🌐 其他地区 (Other) 07 - xiaohe
   type: vless
-  server: 104.19.34.37
+  server: www.wto.org
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -102,33 +101,35 @@ proxies:
     headers:
       Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 08 - xiaohe
-  type: vless
-  server: 104.16.180.112
+  type: vmess
+  server: 172.67.156.116
   port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xx.jimobenpao.com
+  servername: vmess.lbw666.dpdns.org
   network: ws
   ws-opts:
-    path: /
+    path: /ws
     headers:
-      Host: xx.jimobenpao.com
+      Host: vmess.lbw666.dpdns.org
 - name: 🌐 其他地区 (Other) 09 - xiaohe
   type: vless
-  server: 104.21.219.160
+  server: 162.159.249.219
   port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: b538377e-c372-414d-bd02-becfed21852f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
+  servername: shazam.wbciran.com
   network: ws
   ws-opts:
-    path: /tyxyws
+    path: /u7HtaBd
     headers:
-      Host: jp3.yohototo.top
+      Host: shazam.wbciran.com
 proxy-groups:
 - name: PROXIES
   type: select
